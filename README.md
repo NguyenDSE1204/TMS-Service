@@ -1,2 +1,2 @@
 # TMS-Service
-TMS backend microservice system
+TMS microservice system
